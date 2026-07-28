@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1
+"Neural Network (MLP, [16,8], dropout 0.4)",0.6933333333333334,0.0,0.0,0.0
+Logistic Regression,0.6933333333333334,0.0,0.0,0.0
+Majority-class baseline,0.6933333333333334,0.0,0.0,0.0
